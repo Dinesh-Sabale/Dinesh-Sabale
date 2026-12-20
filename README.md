@@ -1,9 +1,11 @@
 <h1 align="center">Dinesh Sabale</h1>
 <p align="center"><strong>Java Full Stack Developer</strong> · Maharashtra, India</p>
 
-<p align="center">
-  <a href="#interview-coach"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=2500&amp;pause=1800&amp;color=159D91&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=48&amp;lines=How+fast+do+you+speak+in+interviews%3F;I+built+a+Java+app+to+find+out." alt="How fast do you speak in interviews? I built a Java app to find out." /></a>
-</p>
+## Professional overview
+
+I’m a 2026 Computer Engineering graduate from Sinhgad Institute of Technology, Lonavala, seeking an **entry-level Java backend or full-stack developer role**. I build REST APIs with **Java and Spring Boot**, connect them to PostgreSQL or MySQL, and use React to build web interfaces.
+
+For my **[Smart AI Interview Coach](https://github.com/Dinesh-Sabale/AI-Powered-Smart-Interview-Coach)**, I integrated the OpenAI API to give candidates feedback on practice answers and used Spring Security with JWT to protect interview sessions. I also built a **[Job Tracker](https://github.com/Dinesh-Sabale/JobTracker)** with Spring Data JPA and Hibernate so users can manage applications and track their progress.
 
 <p align="center">
   <a href="#interview-coach">Interview coach</a> ·
@@ -14,9 +16,7 @@
 
 ## Interview coach
 
-**Did I explain the idea clearly? Was I rushing?** Those are the two questions I ask after practising an interview answer.
-
-I built **[Smart AI Interview Coach](https://github.com/Dinesh-Sabale/AI-Powered-Smart-Interview-Coach)** so candidates can speak or type an answer, get technical feedback and review their speaking pace across practice sessions.
+**[Smart AI Interview Coach](https://github.com/Dinesh-Sabale/AI-Powered-Smart-Interview-Coach)** lets candidates speak or type an answer, get technical feedback and review their speaking pace across practice sessions.
 
 <details>
 <summary><strong>🎙️ Follow a spoken answer from the microphone to the database</strong></summary>
@@ -74,7 +74,5 @@ Use `double wpm = words * 60.0 / seconds;` to keep the decimal and get **112.5**
 </p>
 
 <p align="center">
-  Computer Engineering graduate · Class of 2026<br />
-  <strong>Open to entry-level Java backend and full stack roles</strong><br />
   <a href="https://www.linkedin.com/in/dinesh-sabale-8b25a5257">Connect on LinkedIn ↗</a>
 </p>
