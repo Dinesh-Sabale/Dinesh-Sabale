@@ -156,7 +156,7 @@ July 2026 – Present
   <a href="https://github.com/Dinesh-Sabale">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
   </a>
-  <a href="https://www.linkedin.com/in/dinesh-sabale/">
+  <a href="https://www.linkedin.com/in/dinesh-sabale-8b25a5257/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:sabaledinesh2004@gmail.com">
